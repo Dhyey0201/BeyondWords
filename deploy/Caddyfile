@@ -1,0 +1,30 @@
+{
+	servers {
+		timeouts {
+			read_header 10s
+			read_body 45s
+		}
+	}
+}
+
+{$BEYONDWORDS_DOMAIN} {
+	encode zstd gzip
+
+	handle /api/analyze {
+		request_body {
+			max_size 21102592
+		}
+		reverse_proxy beyondwords:8000 {
+			unhealthy_request_count 2
+		}
+	}
+
+	handle {
+		reverse_proxy beyondwords:8000
+	}
+
+	handle_errors 503 {
+		header Content-Type application/json
+		respond `{"detail":{"message":"Analysis is busy. Try again in a moment."}}` 503
+	}
+}

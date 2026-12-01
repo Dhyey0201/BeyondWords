@@ -1,0 +1,7 @@
+clip_id,audio_path,speaker_id,recording_id,script_id,split,transcript,frustration_rating,rater_count,domain
+REPLACE_train_01,audio/REPLACE_train_01.wav,REPLACE_speaker01,REPLACE_recording01,script_okay,train,"Okay, that's fine.",,,controlled
+REPLACE_train_02,audio/REPLACE_train_02.wav,REPLACE_speaker02,REPLACE_recording02,script_later,train,We can do that later.,,,controlled
+REPLACE_validation_01,audio/REPLACE_validation_01.wav,REPLACE_speaker03,REPLACE_recording03,script_okay,validation,"Okay, that's fine.",,,controlled
+REPLACE_validation_02,audio/REPLACE_validation_02.wav,REPLACE_speaker04,REPLACE_recording04,script_later,validation,We can do that later.,,,controlled
+REPLACE_test_01,audio/REPLACE_test_01.wav,REPLACE_speaker05,REPLACE_recording05,,test,REPLACE with a natural conversational transcript.,,,natural
+REPLACE_test_02,audio/REPLACE_test_02.wav,REPLACE_speaker06,REPLACE_recording06,,test,REPLACE with a natural conversational transcript.,,,natural

@@ -1,0 +1,18 @@
+services:
+  beyondwords:
+    build:
+      context: .
+      args:
+        BEYONDWORDS_INSTALL_ML: ${BEYONDWORDS_INSTALL_ML:-true}
+    ports:
+      - "127.0.0.1:8000:8000"
+    env_file:
+      - .env
+    environment:
+      BEYONDWORDS_ARTIFACT_DIR: /app/artifacts
+      HF_HOME: /app/huggingface
+      OMP_NUM_THREADS: ${OMP_NUM_THREADS:-4}
+    volumes:
+      - ./artifacts:/app/artifacts:ro
+      - ./cache/huggingface:/app/huggingface:ro
+    restart: unless-stopped

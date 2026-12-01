@@ -1,0 +1,15 @@
+.git
+.env
+.venv
+__pycache__
+.pytest_cache
+data/audio
+data/private
+cache
+artifacts
+reports
+*.zip
+
+dist
+build
+*.egg-info

@@ -1,0 +1,25 @@
+services:
+  beyondwords:
+    ports: !reset []
+    environment:
+      ASSEMBLYAI_API_KEY: ""
+      FORWARDED_ALLOW_IPS: "*"
+
+  caddy:
+    image: caddy:2-alpine
+    restart: unless-stopped
+    depends_on:
+      - beyondwords
+    environment:
+      BEYONDWORDS_DOMAIN: ${BEYONDWORDS_DOMAIN:?Set the public hostname}
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./deploy/Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+
+volumes:
+  caddy_data:
+  caddy_config:

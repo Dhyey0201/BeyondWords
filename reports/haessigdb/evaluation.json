@@ -1,0 +1,77 @@
+{
+  "task": "Predict published 1\u201310 mean perceived frustration intensity",
+  "source": "https://doi.org/10.5281/zenodo.18745894",
+  "ratings_sha256": "68a9d2b7023539d12bf80754781273bb7b19b10bdb6b18eca8d0f096526eb619",
+  "encoder_revision": "4c66d4806a428f2e922ccfa1a962776e232d487b",
+  "clips": 80,
+  "per_actor_cap": 20,
+  "folds": [
+    {
+      "held_out_actor": "1",
+      "train_clips": 60,
+      "test_clips": 20,
+      "exact_transcript_overlap": 0,
+      "mae": {
+        "mean": 1.621388888888888,
+        "text": 1.5232154919407568,
+        "audio": 1.398845136580693,
+        "combined": 1.3871071296127706
+      }
+    },
+    {
+      "held_out_actor": "2",
+      "train_clips": 60,
+      "test_clips": 20,
+      "exact_transcript_overlap": 0,
+      "mae": {
+        "mean": 2.225,
+        "text": 2.1371761876443163,
+        "audio": 2.0205511096755044,
+        "combined": 1.9910372188533203
+      }
+    },
+    {
+      "held_out_actor": "3",
+      "train_clips": 60,
+      "test_clips": 20,
+      "exact_transcript_overlap": 0,
+      "mae": {
+        "mean": 1.9906944444444448,
+        "text": 1.8552958056156321,
+        "audio": 1.8439355567770548,
+        "combined": 1.7748667346712295
+      }
+    },
+    {
+      "held_out_actor": "4",
+      "train_clips": 60,
+      "test_clips": 20,
+      "exact_transcript_overlap": 0,
+      "mae": {
+        "mean": 2.1508333333333343,
+        "text": 1.9079769778386868,
+        "audio": 1.6671531900179126,
+        "combined": 1.6735965835545386
+      }
+    }
+  ],
+  "encoder_warm_median_ms": 151.32612502202392,
+  "models": {
+    "mean": {
+      "mae": 1.9969791666666665,
+      "rmse": 2.369735779764289
+    },
+    "text": {
+      "mae": 1.855916115759848,
+      "rmse": 2.2147434691162244
+    },
+    "audio": {
+      "mae": 1.732621248262791,
+      "rmse": 2.023281971107691
+    },
+    "combined": {
+      "mae": 1.7066519166729648,
+      "rmse": 1.9929614635543662
+    }
+  }
+}
