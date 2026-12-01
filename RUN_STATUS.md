@@ -76,4 +76,8 @@ Hugging Face authenticated the deployment account, then rejected creation of the
 
 ## Public AWS Lightsail deployment
 
-Deployed BeyondWords on Ubuntu 24.04 with Docker and Caddy. Chrome loaded the public HTTPS site with normal certificate verification at both 1280 and 390 pixels. Each browser test uploaded a public human-speech fixture, supplied a manual transcript, checked all three live intensity cards, and matched the downloaded JSON to the API response. Warm inference for the fixture took about 0.19 seconds on the instance. Public AssemblyAI calls are disabled. Let's Encrypt issued the IP-address certificate through Caddy. [Public BeyondWords demo](https://3.21.104.84/)
+Deployed BeyondWords on Ubuntu 24.04 with Docker and Caddy. Chrome loaded the public HTTPS site with normal certificate verification at both 1280 and 390 pixels. Each browser test uploaded a public human-speech fixture, supplied a manual transcript, checked all three live intensity cards, and matched the downloaded JSON to the API response. Warm inference for the fixture took about 0.19 seconds on the instance. Public AssemblyAI calls were disabled during the initial deployment check. Let's Encrypt issued the IP-address certificate through Caddy. [Public BeyondWords demo](https://3.21.104.84/)
+
+### Public transcription enabled
+
+Enabled AssemblyAI on the deployed Lightsail instance using its server-side environment file. Chrome submitted a seven-second public sample with an empty transcript. The API returned a 16-word AssemblyAI transcript and all three intensity scores. The provider stage took 2.95 seconds. [Public BeyondWords demo](https://3.21.104.84/)

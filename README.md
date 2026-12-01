@@ -75,7 +75,7 @@ node --check web/app.js
 ```
 
 - **Local Docker** uses `docker compose up --build` after you create `.env`, train the model, and populate `cache/huggingface`. Compose binds to localhost.
-- **Public hosting** can use a Hugging Face Docker Space or Caddy on a Linux server. The public demo expects a typed transcript. [Deployment guide](deploy/README.md)
+- **Public hosting** can use a Hugging Face Docker Space or Caddy on a Linux server. The hosted demo supports automatic transcription and typed transcripts. The public deployment template starts with automatic transcription disabled. [Deployment guide](deploy/README.md)
 - **Verification** covers the 48-test suite, a clean wheel install, real WavLM inference, browser upload and export, an actual AssemblyAI request, and Linux ARM64 Docker inference. [Run status](RUN_STATUS.md) · [Reproduce the checks](docs/VERIFICATION.md)
 
 ## Credits
