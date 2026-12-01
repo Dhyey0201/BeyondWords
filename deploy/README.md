@@ -34,6 +34,6 @@ To stop the demo while keeping the stored TLS certificates, run the same Compose
 
 ## Hosted alternative with no server or custom domain
 
-Hugging Face Docker Spaces can run the frontend, FastAPI, and CPU WavLM together. Create a public Docker Space on CPU Basic, or authenticate with a write-capable account and use the Hub API to create it. On CPU Basic, the Space can sleep after inactivity. [Hugging Face Docker Spaces](https://huggingface.co/docs/hub/spaces-sdks-docker)
+Hugging Face Docker Spaces can run the frontend, FastAPI, and CPU WavLM together. Create a public Docker Space on CPU Basic, or authenticate with a write-capable account and use the Hub API to create it. Hugging Face requires an eligible paid plan to create a CPU Basic Docker Space. CPU Basic has no additional hourly compute cost and can sleep after inactivity. [Space account requirements](https://huggingface.co/docs/huggingface_hub/guides/manage-spaces) [Hugging Face Docker Spaces](https://huggingface.co/docs/hub/spaces-sdks-docker)
 
 Stage the upload from the project directory using `python deploy/package_space.py cache/space-public`. Choose a fresh output directory if it already exists. The staged folder includes the trained intensity weights. The Docker build downloads the pinned public encoder. The staging script copies an explicit file list and excludes local credentials, speech data and the local encoder cache. Upload the contents to the Space repository root, then wait for the build and verify the public URL with a short upload and manual transcript before sharing it.

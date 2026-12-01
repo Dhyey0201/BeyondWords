@@ -69,3 +69,7 @@ A temporary Compose container bound to `127.0.0.1:18774` served the frontend, Ja
 ## Public HTTPS deployment preparation
 
 Added a Caddy Compose override, upload cap, and analysis concurrency limit. The public override publishes only Caddy and clears the AssemblyAI key. A loopback-only HTTPS test with Caddy's local certificate verified same-origin multipart uploads, all three intensity scores, and disabled AssemblyAI. An oversized request returned HTTP 413. Public DNS, certificate issuance, and externally reachable startup await a server and hostname. See [public deployment](deploy/README.md).
+
+### Hosted deployment attempt
+
+Hugging Face authenticated the deployment account, then rejected creation of the public `Dhyey02/BeyondWords` Docker Space with HTTP 402. The provider requires a paid plan to create a CPU Basic Docker Space. No Space or public app URL was created. [Hugging Face account requirements](https://huggingface.co/docs/huggingface_hub/guides/manage-spaces)
