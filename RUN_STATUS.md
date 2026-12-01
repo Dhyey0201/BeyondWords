@@ -73,3 +73,7 @@ Added a Caddy Compose override, upload cap, and analysis concurrency limit. The 
 ### Hosted deployment attempt
 
 Hugging Face authenticated the deployment account, then rejected creation of the public `Dhyey02/BeyondWords` Docker Space with HTTP 402. The provider requires a paid plan to create a CPU Basic Docker Space. No Space or public app URL was created. [Hugging Face account requirements](https://huggingface.co/docs/huggingface_hub/guides/manage-spaces)
+
+## Public AWS Lightsail deployment
+
+Deployed BeyondWords on Ubuntu 24.04 with Docker and Caddy. Chrome loaded the public HTTPS site with normal certificate verification at both 1280 and 390 pixels. Each browser test uploaded a public human-speech fixture, supplied a manual transcript, checked all three live intensity cards, and matched the downloaded JSON to the API response. Warm inference for the fixture took about 0.19 seconds on the instance. Public AssemblyAI calls are disabled. Let's Encrypt issued the IP-address certificate through Caddy. [Public BeyondWords demo](https://3.21.104.84/)

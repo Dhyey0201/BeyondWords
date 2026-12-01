@@ -4,7 +4,7 @@
 
 BeyondWords is a speech research demo that compares three models on the same clip. Upload or record speech to see how the transcript, a frozen WavLM encoder, and their combination each estimate **listener-rated frustration intensity on a 1–10 scale**.
 
-[Quick start](#quick-start) · [Results](#pilot-results) · [Reproduce the pilot](docs/HAESSIGDB_PILOT.md) · [Deploy](deploy/README.md)
+[Try the live demo](https://3.21.104.84/) · [Quick start](#quick-start) · [Results](#pilot-results) · [Reproduce the pilot](docs/HAESSIGDB_PILOT.md) · [Deploy](deploy/README.md)
 
 ![BeyondWords workbench showing the waveform and three intensity estimates from a real upload](docs/images/workbench.png)
 
