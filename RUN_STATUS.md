@@ -81,3 +81,7 @@ Deployed BeyondWords on Ubuntu 24.04 with Docker and Caddy. Chrome loaded the pu
 ### Public transcription enabled
 
 Enabled AssemblyAI on the deployed Lightsail instance using its server-side environment file. Chrome submitted a seven-second public sample with an empty transcript. The API returned a 16-word AssemblyAI transcript and all three intensity scores. The provider stage took 2.95 seconds. [Public BeyondWords demo](https://3.21.104.84/)
+
+### Shareable hostname
+
+Caddy now also serves `beyondwords.3-21-104-84.sslip.io`. The free sslip.io DNS service resolves the hostname to the Lightsail IP. Verified trusted HTTPS, the app homepage, transcription configuration, and a same-origin speech upload returning all three intensity scores. The IP URL still responds. LinkedIn's outbound redirect remains unverified. [BeyondWords demo](https://beyondwords.3-21-104-84.sslip.io/)

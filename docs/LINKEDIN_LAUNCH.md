@@ -16,4 +16,4 @@ I compared three models on 80 human-rated speech clips from HaessigDB, holding o
 
 The combined model beat text alone for all four held-out actors. The improvement over audio alone was much smaller. The clips came from acted English support calls, so the next question is whether the pattern holds on everyday speech with more speakers.
 
-Try BeyondWords. Upload a short clip, let AssemblyAI transcribe it or paste your own transcript, and compare the three estimates. [Live demo](https://3.21.104.84/) · [Source and results](https://github.com/Dhyey0201/BeyondWords)
+Try BeyondWords. Upload a short clip, let AssemblyAI transcribe it or paste your own transcript, and compare the three estimates. [Live demo](https://beyondwords.3-21-104-84.sslip.io/) · [Source and results](https://github.com/Dhyey0201/BeyondWords)
