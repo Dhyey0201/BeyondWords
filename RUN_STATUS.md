@@ -85,3 +85,7 @@ Enabled AssemblyAI on the deployed Lightsail instance using its server-side envi
 ### Shareable hostname
 
 Caddy now also serves `beyondwords.3-21-104-84.sslip.io`. The free sslip.io DNS service resolves the hostname to the Lightsail IP. Verified trusted HTTPS, the app homepage, transcription configuration, and a same-origin speech upload returning all three intensity scores. The IP URL still responds. LinkedIn's outbound redirect remains unverified. [BeyondWords demo](https://beyondwords.3-21-104-84.sslip.io/)
+
+### CloudFront public entry point
+
+Verified the complete CloudFront path in Chrome after configuring the HTTPS origin, viewer Host exclusion, and the WAF body-size rule override. A seven-second public clip succeeded with a supplied transcript and with AssemblyAI. Chrome displayed all three live scores and the downloaded JSON matched the API response. The CloudFront URL is the preferred link for sharing. LinkedIn's redirect from the actual post remains unverified. [BeyondWords demo](https://d1c32i6jlusjdr.cloudfront.net/)
